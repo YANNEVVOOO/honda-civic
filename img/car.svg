@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+    <rect width="800" height="500" fill="#1a1712"/>
+    <rect x="0" y="0" width="800" height="500" fill="url(#g)" opacity="0.6"/>
+    <defs>
+        <radialGradient id="g" cx="50%" cy="50%" r="70%">
+            <stop offset="0%" stop-color="#ff7a1a" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#ff7a1a" stop-opacity="0"/>
+        </radialGradient>
+    </defs>
+    <g transform="translate(400 260)">
+        <ellipse cx="0" cy="10" rx="70" ry="16" fill="#000" opacity="0.5"/>
+        <path d="M-200 10 C-160 -40 -80 -60 40 -60 L150 -40 C170 -30 180 -20 185 -5 L190 10 Z"
+              fill="#ff7a1a" stroke="#2e281f" stroke-width="3"/>
+        <rect x="-170" y="-95" width="90" height="40" rx="6" fill="#3a332a"/>
+        <rect x="-150" y="-88" width="50" height="26" rx="4" fill="#a89f92"/>
+        <rect x="-40" y="-102" width="120" height="50" rx="6" fill="#3a332a"/>
+        <rect x="-28" y="-96" width="96" height="38" rx="4" fill="#12100d"/>
+        <rect x="-70" y="-40" width="150" height="34" rx="4" fill="#a89f92" opacity="0.25"/>
+        <circle cx="-150" cy="10" r="34" fill="#2e281f" stroke="#ff7a1a" stroke-width="4"/>
+        <circle cx="150" cy="10" r="34" fill="#2e281f" stroke="#ff7a1a" stroke-width="4"/>
+        <circle cx="-150" cy="10" r="14" fill="#12100d"/>
+        <circle cx="150" cy="10" r="14" fill="#12100d"/>
+    </g>
+    <text x="400" y="430" text-anchor="middle" fill="#a89f92" font-family="Segoe UI, Arial" font-size="20">
+        Добавьте фото: img/car.jpg
+    </text>
+</svg>
